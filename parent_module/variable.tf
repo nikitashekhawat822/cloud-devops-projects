@@ -1,0 +1,10 @@
+variable "rg" { type = any }
+variable "vnet" { type = any }
+variable "snet" { type = any }
+variable "pip" { type = any }
+variable "natgw" { type = any }
+variable "nic" { type = any }
+variable "vm" { type = any }
+variable "bastion" { type = any }
+variable "appgw" { type = any }
+variable "key_vault" { type = any }

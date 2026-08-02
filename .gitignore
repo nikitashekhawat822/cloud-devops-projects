@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+**/.terraform/
+
+*.tfstate
+*.tfstate.*
+
+# Lock file (optional)
+.terraform.lock.hcl
+
+# Variable files (agar secrets hain)
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
