@@ -8,9 +8,7 @@
 # Lock file (optional)
 .terraform.lock.hcl
 
-# Variable files (agar secrets hain)
-*.tfvars
-*.tfvars.json
+
 
 # Terraform plan files
 *.tfplan
