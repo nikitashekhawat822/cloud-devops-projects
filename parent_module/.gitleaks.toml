@@ -1,0 +1,6 @@
+title = "Custom Gitleaks Configuration"
+
+[[rules]]
+id = "generic-password"
+description = "Hardcoded Password"
+regex = '''(?i)(password|passwd|pwd)\s*[:=]\s*["']?([^"'\s#;]{3,})["']?'''
