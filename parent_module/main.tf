@@ -46,14 +46,6 @@ module "bastion" {
   bastion    = var.bastion
 }
 
-
-# module "appgw" {
-#   depends_on = [module.rg, module.vnet, module.snet, module.pip, module.nic]
-#   source     = "../child_module/azurerm_app_gateway"
-#   appgw      = var.appgw
-#   pips       = module.pip.pips
-# }
-
 module "appgw" {
   depends_on = [module.rg, module.vnet, module.snet, module.pip, module.nic]
 
