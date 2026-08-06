@@ -20,10 +20,10 @@ This project automates the deployment of Azure infrastructure using Terraform mo
 - NAT Gateway
 - Linux Virtual Machine
 - Public IP
-- Application Gateway *(if implemented)*
-- Internal Load Balancer *(if implemented)*
-- Azure Key Vault *(if implemented)*
-- Azure Bastion *(if implemented)*
+- Application Gateway 
+- Internal Load Balancer 
+- Azure Key Vault 
+- Azure Bastion 
 
 ---
 
@@ -140,6 +140,8 @@ Subnets + NSG + NAT Gateway
 
 
 ---
+
+For security reasons, the actual VM administrator password is stored in Azure Key Vault and is not committed to GitHub.
 
 ## 📈 Future Enhancements
 

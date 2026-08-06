@@ -100,8 +100,8 @@ vm = {
     nic_name                        = "dev-nic-linux"
     os_type                         = "linux"
     size                            = "Standard_D2s_v3"
-    admin_username                  = "devadmin"
-    admin_password                  = "Password@123456"
+    admin_username                  =  "devadmin"
+    admin_password                   = "<stored-in-azure-key-vault>"
     disable_password_authentication = false
 
     storage_image_reference = {
@@ -126,7 +126,7 @@ vm = {
     os_type                         = "windows"
     size                            = "Standard_DC1ds_v3"
     admin_username                  = "devadmin"
-    admin_password                  = "Password@123456"
+    admin_password = "<stored-in-azure-key-vault>"
     disable_password_authentication = false
 
     storage_image_reference = {
