@@ -1,2 +1,2 @@
-variable "key_vault" {}
+variable "key_vault" {type = any}
 

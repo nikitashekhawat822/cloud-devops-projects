@@ -1,2 +1,2 @@
-variable "nic" {}
+variable "nic" {type = any}
 

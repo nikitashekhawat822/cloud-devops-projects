@@ -1,1 +1,1 @@
-variable "natgw" {}
+variable "natgw" {type = any}

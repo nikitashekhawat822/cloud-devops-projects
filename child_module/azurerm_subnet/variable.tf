@@ -1,3 +1,1 @@
-variable "snet" {
-
-}
+variable "snet" {type = any}

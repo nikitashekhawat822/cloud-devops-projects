@@ -126,7 +126,7 @@ vm = {
     os_type                         = "windows"
     size                            = "Standard_DC1ds_v3"
     admin_username                  = "devadmin"
-    admin_password = "<stored-in-azure-key-vault>"
+    admin_password                  ="<stored-in-azure-key-vault>"
     disable_password_authentication = false
 
     storage_image_reference = {

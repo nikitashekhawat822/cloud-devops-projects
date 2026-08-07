@@ -1,1 +1,1 @@
-variable "bastion" {}
+variable "bastion" {type = any}

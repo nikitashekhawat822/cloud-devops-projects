@@ -1,3 +1,1 @@
-variable "vm" {
-  
-}
+variable "vm" {type = any}

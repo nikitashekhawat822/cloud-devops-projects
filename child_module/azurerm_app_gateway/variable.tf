@@ -1,2 +1,2 @@
-variable "appgw" {}
+variable "appgw" {type = any}
 

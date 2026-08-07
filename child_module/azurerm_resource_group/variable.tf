@@ -1,3 +1,1 @@
-variable "rg" {
-
-}
+variable "rg" {type = any}
